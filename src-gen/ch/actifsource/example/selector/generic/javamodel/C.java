@@ -24,6 +24,10 @@ public class C extends DynamicResource implements IC {
     super(IC.TYPE_ID);
   }
   
+  public C(ch.actifsource.core.Resource resource) {
+    super(resource, IC.TYPE_ID);
+  }
+  
   public C(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IC.TYPE_ID);
   }
@@ -101,4 +105,4 @@ public class C extends DynamicResource implements IC {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,a7570382-27ea-11eb-a5fe-13a4cfefee49,qNW4Ma7k663NgciKGmEW+onBbFE=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,a7570382-27ea-11eb-a5fe-13a4cfefee49,3KliBZWiJG62QkybwqbrB62b9Kg=] */
